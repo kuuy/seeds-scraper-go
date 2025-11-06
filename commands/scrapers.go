@@ -1,0 +1,16 @@
+package commands
+
+import (
+  "github.com/urfave/cli/v2"
+  "scraper.local/seeds/commands/scrapers"
+)
+
+func NewScrapersCommand() *cli.Command {
+  return &cli.Command{
+    Name:  "scrapers",
+    Usage: "",
+    Subcommands: []*cli.Command{
+      scrapers.NewTiktok3Command(),
+    },
+  }
+}
